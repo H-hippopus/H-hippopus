@@ -1,6 +1,6 @@
 ## Hi there 👋
-[![Solved.ac Profile](http://mazassumnida.wtf/api/generate_badge?boj=det_hippopus)](https://solved.ac/det_hippopus)
-<!--
+<a href="https://solved.ac/profile/det_hippopus/">
+    <img alt="Solved.ac" src="https://mazassumnida.wtf/api/v2/generate_badge?boj=det_hippopus">
 **H-hippopus/H-hippopus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
